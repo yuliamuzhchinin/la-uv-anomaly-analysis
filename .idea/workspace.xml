@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ada244df-32f8-4cd7-bdef-53fb08db2e89" name="Changes" comment="analysis of uv data from earthaccess">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-    </list>
+    <list default="true" id="ada244df-32f8-4cd7-bdef-53fb08db2e89" name="Changes" comment="saved images and added them to readme" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -48,22 +45,22 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000003374157" />
-      <entry key="S2" value="1.0052039941455706" />
-      <entry key="S5" value="1.2047950585389418" />
-      <entry key="S10" value="1.8469826220963974" />
-      <entry key="S30" value="3.855287791839689" />
-      <entry key="S60" value="5.285515760804848" />
-      <entry key="M2" value="6.457283458325968" />
-      <entry key="M5" value="8.483732348160206" />
-      <entry key="M10" value="11.366333932106818" />
-      <entry key="M15" value="13.248824344339939" />
-      <entry key="M30" value="15.987187771960889" />
-      <entry key="H1" value="17.801042504822828" />
-      <entry key="H2" value="18.847460733658888" />
-      <entry key="H4" value="19.41096370739557" />
-      <entry key="D1" value="25.98132729827242" />
-      <entry key="W1" value="46.569645172070075" />
+      <entry key="MS500" value="1.0000823800210195" />
+      <entry key="S2" value="1.3265744683424103" />
+      <entry key="S5" value="3.417635364333986" />
+      <entry key="S10" value="5.876742748728904" />
+      <entry key="S30" value="8.862240372380644" />
+      <entry key="S60" value="10.051719472204761" />
+      <entry key="M2" value="11.636160939262641" />
+      <entry key="M5" value="15.121128911298815" />
+      <entry key="M10" value="19.02824657888918" />
+      <entry key="M15" value="21.532111930836265" />
+      <entry key="M30" value="25.26815276555906" />
+      <entry key="H1" value="27.820354135264257" />
+      <entry key="H2" value="29.321827794017953" />
+      <entry key="H4" value="30.138598107886892" />
+      <entry key="D1" value="36.92050672529838" />
+      <entry key="W1" value="57.554151293534744" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -85,23 +82,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.2588162309603444" />
-      <entry key="MS500" value="0.7631296047890074" />
-      <entry key="S2" value="0.9397058347676713" />
-      <entry key="S5" value="1.1749519611256516" />
-      <entry key="S10" value="1.8261895195410875" />
-      <entry key="S30" value="3.841554274539" />
-      <entry key="S60" value="5.276095329608442" />
-      <entry key="M2" value="6.451409301754316" />
-      <entry key="M5" value="8.480392422223048" />
-      <entry key="M10" value="11.364088575100686" />
-      <entry key="M15" value="13.247106301178572" />
-      <entry key="M30" value="15.986178653745004" />
-      <entry key="H1" value="17.800490603131376" />
-      <entry key="H2" value="18.847171451354505" />
-      <entry key="H4" value="19.41081552532606" />
-      <entry key="D1" value="25.981301115133142" />
-      <entry key="W1" value="46.569640958977274" />
+      <entry key="MS100" value="2.06033881676537E-17" />
+      <entry key="MS500" value="5.413328368763516E-4" />
+      <entry key="S2" value="0.4721399076633609" />
+      <entry key="S5" value="2.8787851557066224" />
+      <entry key="S10" value="5.555107475316282" />
+      <entry key="S30" value="8.74060096463006" />
+      <entry key="S60" value="9.988555908064988" />
+      <entry key="M2" value="11.603114237914857" />
+      <entry key="M5" value="15.106511119806534" />
+      <entry key="M10" value="19.0201648051131" />
+      <entry key="M15" value="21.526416257008954" />
+      <entry key="M30" value="25.26508746667417" />
+      <entry key="H1" value="27.81875034163864" />
+      <entry key="H2" value="29.321005438591346" />
+      <entry key="H4" value="30.138181435983828" />
+      <entry key="D1" value="36.92043550896766" />
+      <entry key="W1" value="57.55414063975699" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -155,7 +152,7 @@
       <workItem from="1781067844842" duration="10000" />
       <workItem from="1795796515095" duration="28480000" />
       <workItem from="1797094357162" duration="3869000" />
-      <workItem from="1797542828428" duration="1288000" />
+      <workItem from="1797542828428" duration="1638000" />
     </task>
     <task id="LOCAL-00001" summary="analysis of uv data from earthaccess">
       <option name="closed" value="true" />
@@ -165,7 +162,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797094457522</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="saved images and added them to readme">
+      <option name="closed" value="true" />
+      <created>1797544224377</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797544224377</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -184,7 +189,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="analysis of uv data from earthaccess" />
-    <option name="LAST_COMMIT_MESSAGE" value="analysis of uv data from earthaccess" />
+    <MESSAGE value="saved images and added them to readme" />
+    <option name="LAST_COMMIT_MESSAGE" value="saved images and added them to readme" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/la_uv_anomaly_analysis$data_download.coverage" NAME="data_download Coverage Results" MODIFIED="1795796852021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
