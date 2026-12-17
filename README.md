@@ -2,7 +2,7 @@
 
 Analyzing UV trends in Los Angeles using NASA satellite data (DSCOVR EPIC, MERRA-2), with AI-assisted interpretation via the Claude API.
 
-![Daily erythemal UV dose in Los Angeles, all-sky vs. clear-sky](src/images/uv_daily.png)
+![Daily erythemal UV dose in Los Angeles, all-sky vs. clear-sky](src/data/uv_daily.png)
 
 ## Overview
 
