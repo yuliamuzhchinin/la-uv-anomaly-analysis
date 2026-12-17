@@ -4,15 +4,17 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ada244df-32f8-4cd7-bdef-53fb08db2e89" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/UV Model Analysis.ipynb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/la-uv-anomaly-analysis.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/la-uv-anomaly-analysis.iml" afterDir="false" />
+    <list default="true" id="ada244df-32f8-4cd7-bdef-53fb08db2e89" name="Changes" comment="analysis of uv data from earthaccess">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="1646" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -24,40 +26,44 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "yuliamuzhchinin"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yuliamuzhchinin&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/yuliamuzhchinin/la-uv-anomaly-analysis.git",
-    "accountId": "b70c634e-9d49-4a0b-8110-fc81bb62337e"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yuliamuzhchinin/la-uv-anomaly-analysis.git&quot;,
+    &quot;accountId&quot;: &quot;b70c634e-9d49-4a0b-8110-fc81bb62337e&quot;
   }
-}]]></component>
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0000000000000002" />
-      <entry key="H2" value="1.0000000506846283" />
-      <entry key="H4" value="1.0012306506488773" />
-      <entry key="D1" value="7.133708445012636" />
-      <entry key="W1" value="27.616396811563813" />
+      <entry key="MS500" value="1.0000000003374157" />
+      <entry key="S2" value="1.0052039941455706" />
+      <entry key="S5" value="1.2047950585389418" />
+      <entry key="S10" value="1.8469826220963974" />
+      <entry key="S30" value="3.855287791839689" />
+      <entry key="S60" value="5.285515760804848" />
+      <entry key="M2" value="6.457283458325968" />
+      <entry key="M5" value="8.483732348160206" />
+      <entry key="M10" value="11.366333932106818" />
+      <entry key="M15" value="13.248824344339939" />
+      <entry key="M30" value="15.987187771960889" />
+      <entry key="H1" value="17.801042504822828" />
+      <entry key="H2" value="18.847460733658888" />
+      <entry key="H4" value="19.41096370739557" />
+      <entry key="D1" value="25.98132729827242" />
+      <entry key="W1" value="46.569645172070075" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,23 +85,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.21763764082403103" />
-      <entry key="MS500" value="0.7371346086455506" />
-      <entry key="S2" value="0.9265880618903709" />
-      <entry key="S5" value="0.9699619103417348" />
-      <entry key="S10" value="0.9848664428955506" />
-      <entry key="S30" value="0.9949298176622132" />
-      <entry key="S60" value="0.9974616873154644" />
-      <entry key="M2" value="0.9987300372550454" />
-      <entry key="M5" value="0.99949182123418" />
-      <entry key="M10" value="0.999745878328178" />
-      <entry key="M15" value="0.9998305783759943" />
-      <entry key="M30" value="0.9999152855997324" />
-      <entry key="H1" value="0.9999576419027622" />
-      <entry key="H2" value="0.999978871411606" />
-      <entry key="H4" value="1.001220059639826" />
-      <entry key="D1" value="7.133705695550499" />
-      <entry key="W1" value="27.61639595934535" />
+      <entry key="MS100" value="0.2588162309603444" />
+      <entry key="MS500" value="0.7631296047890074" />
+      <entry key="S2" value="0.9397058347676713" />
+      <entry key="S5" value="1.1749519611256516" />
+      <entry key="S10" value="1.8261895195410875" />
+      <entry key="S30" value="3.841554274539" />
+      <entry key="S60" value="5.276095329608442" />
+      <entry key="M2" value="6.451409301754316" />
+      <entry key="M5" value="8.480392422223048" />
+      <entry key="M10" value="11.364088575100686" />
+      <entry key="M15" value="13.247106301178572" />
+      <entry key="M30" value="15.986178653745004" />
+      <entry key="H1" value="17.800490603131376" />
+      <entry key="H2" value="18.847171451354505" />
+      <entry key="H4" value="19.41081552532606" />
+      <entry key="D1" value="25.981301115133142" />
+      <entry key="W1" value="46.569640958977274" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -106,29 +112,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.data_download.executor": "Run",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/muzhc/la-uv-anomaly-analysis",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.data_download.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/muzhc/la-uv-anomaly-analysis&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -147,11 +154,37 @@
       <updated>1781067841700</updated>
       <workItem from="1781067844842" duration="10000" />
       <workItem from="1795796515095" duration="28480000" />
+      <workItem from="1797094357162" duration="3869000" />
+      <workItem from="1797542828428" duration="1288000" />
     </task>
+    <task id="LOCAL-00001" summary="analysis of uv data from earthaccess">
+      <option name="closed" value="true" />
+      <created>1797094457522</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797094457522</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="analysis of uv data from earthaccess" />
+    <option name="LAST_COMMIT_MESSAGE" value="analysis of uv data from earthaccess" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/la_uv_anomaly_analysis$data_download.coverage" NAME="data_download Coverage Results" MODIFIED="1795796852021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
